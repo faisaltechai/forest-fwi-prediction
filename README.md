@@ -48,7 +48,6 @@ ML-Project/
 ├── application.py
 ├── requirements.txt
 └── README.md
-```
 
 ---
 
