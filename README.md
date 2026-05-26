@@ -7,7 +7,9 @@ This project focuses on predicting the **Fire Weather Index (FWI)** using Machin
 The project follows a structured pipeline including data preprocessing, feature engineering, model training, and deployment through a Flask-based web application.
 
 ---
+**Predict wildfire risk in real time using machine learning.**
 
+[🚀 Try the Live App](https://forest-fwi-prediction.onrender.com/predictdata) · [🐛 Report a Bug](https://github.com/faisaltechai/ML-Project/issues)
 ## Project Workflow
 
 ### Data Preparation
@@ -48,8 +50,7 @@ ML-Project/
 ├── application.py
 ├── requirements.txt
 └── README.md
-
----
+```
 
 ## Running the Application
 
@@ -60,7 +61,6 @@ pip install -r requirements.txt
 python application.py
 ```
 
-Then open your browser and go to: http://127.0.0.1:5000
 
 ---
 
